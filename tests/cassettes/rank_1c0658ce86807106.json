@@ -1,0 +1,278 @@
+{
+  "task": "rank",
+  "model": "deepseek-flash",
+  "request": {
+    "goal": "（用户未填写目标，请选择最值得对比的文档）",
+    "limit": 3,
+    "candidates": [
+      {
+        "id": "c25",
+        "title": "2026年第三季度第三支柱报告",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20261030/fd624fba-8e9a-4a37-98ae-860da5c5bf36.pdf",
+        "context": "2026年第三季度第三支柱报告"
+      },
+      {
+        "id": "c20",
+        "title": "【A股新闻稿】招商银行公布2024年中期业绩.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20240903/8776ff66-39b1-43b5-8dc6-a4cf496c1cca.pdf",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c21",
+        "title": "【H股新聞稿】招商銀行公佈2024年中期業績.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20240903/9adde4fa-11c9-4bbe-8281-de2f437860ab.pdf",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c23",
+        "title": "招商银行2023年度业绩PPT_20240325_（挂网版定稿）.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20240408/fcb430cb-cbe8-427a-b2c0-bf40037a0f73.pdf",
+        "context": ""
+      },
+      {
+        "id": "c24",
+        "title": "[H股公告]更换联席公司秘书",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20261030/524abe82-6936-4a15-81f6-2030eaf27f87.pdf",
+        "context": "[H股公告]更换联席公司秘书"
+      },
+      {
+        "id": "c29",
+        "title": "招商銀行股份有限公司日常關聯交易公告",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/CIOAMananger/20261030/d51e18e1-3b25-4627-b173-75220c1d07ba.pdf",
+        "context": "招商銀行股份有限公司日常關聯交易公告"
+      },
+      {
+        "id": "c3",
+        "title": "招商银行2026年中期业绩数据摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20261102/b21d81cd-9c03-4006-8c72-a84fa282f378.pdf",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c4",
+        "title": "招商银行2026年中期业绩数据摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260904/a3804560-1bd0-4fb9-8fe3-1a80a6df974e.pdf",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c5",
+        "title": "招商銀行2026年中期業績數據摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260904/01ff92be-b2fd-48a2-a499-fa44bcb95e90.pdf",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c6",
+        "title": "招商银行2026年度中期业绩摘要PPT",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260904/f33f7b67-31c6-4501-8d01-a87e46e964bc.pdf",
+        "context": "· 业绩PPT"
+      },
+      {
+        "id": "c18",
+        "title": "招商银行公布2024年第三季度业绩",
+        "type": "docx",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20241104/7b0ea820-9ae4-47a1-95b6-3a406181eee5.docx",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c19",
+        "title": "招商銀行公佈2024年第三季度業績",
+        "type": "docx",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20241104/591e1d3a-20e6-41db-a5f6-64a3c0d31f16.docx",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c7",
+        "title": "招商银行2025年度中期业绩摘要PPT_中文_定稿.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20250902/99961d47-087c-4308-8e12-41e59955cc35.pdf",
+        "context": ""
+      },
+      {
+        "id": "c8",
+        "title": "招商银行2025年度业绩数据摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260408/84edf174-c5e6-4eb2-a60c-34715531016a.pdf",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c9",
+        "title": "招商銀行2025年度業績數據摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260408/87b13f3a-406d-4389-8ac9-f1963f443520.pdf",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c10",
+        "title": "招商银行2025年度业绩摘要PPT",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260409/4e4e3c3e-c293-49bf-8cb6-f9db3813ef25.pdf",
+        "context": "· 业绩PPT"
+      },
+      {
+        "id": "c11",
+        "title": "招商银行2025年第三季度业绩数据摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20251031/9d9192f0-21a4-45f0-b2d1-221405137ac4.pdf",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c12",
+        "title": "招商銀行2025年第三季度業績數據摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20251031/0ed63fb3-7ed1-4118-967f-5a0d13f79b22.pdf",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c13",
+        "title": "招商银行2025年中期业绩数据摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20250902/04abf237-5cd0-4c42-a372-6f4235f15561.pdf",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c14",
+        "title": "招商銀行2025年中期業績數據摘要",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20250902/c4b0426b-51c9-4e40-8016-21cb3799b9d4.pdf",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c17",
+        "title": "招商银行2024年度业绩摘要PPT.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20250328/0a7f4b4b-bb20-43f2-b0f9-c16115717b75.pdf",
+        "context": "· 业绩PPT"
+      },
+      {
+        "id": "c22",
+        "title": "招商银行2024年度中期业绩摘要PPT(定稿版)_20240829.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20240903/aa3bcd29-945f-4859-a3b3-c3319302a5ed.pdf",
+        "context": "· 业绩PPT"
+      },
+      {
+        "id": "c15",
+        "title": "招商银行2024年度业绩数据摘要_20250325.docx",
+        "type": "docx",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20250328/b43c00cc-30ed-46ab-926f-236ef4bd90d4.docx",
+        "context": "· 新闻稿"
+      },
+      {
+        "id": "c16",
+        "title": "招商銀行2024年度業績數據摘要_20250325.docx",
+        "type": "docx",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20250328/f75cf5da-d5e3-4c5d-917f-33edcba9bc6e.docx",
+        "context": "· 新聞稿"
+      },
+      {
+        "id": "c26",
+        "title": "内部审计章程（第六版）",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20261030/fdbf5ff4-41d9-44fc-9ae4-d32ba55946cd.pdf",
+        "context": "内部审计章程（第六版）"
+      },
+      {
+        "id": "c27",
+        "title": "截至二零二六年十月三十一日止月份之股份發行人的證券變動月報...",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/CIOAMananger/20261103/61e207a7-b485-4b51-b1fe-53c81f913ab0.pdf",
+        "context": "截至二零二六年十月三十一日止月份之股份發行人的證券變動月報..."
+      },
+      {
+        "id": "c28",
+        "title": "更換聯席公司秘書",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/CIOAMananger/20261030/3fe1f8c3-5052-4086-b47b-42cd0e2a386a.pdf",
+        "context": "更換聯席公司秘書"
+      },
+      {
+        "id": "c30",
+        "title": "yhsc.pdf",
+        "type": "pdf",
+        "url": "http://live.cmbchina.com/webpages/ecds/images/yhsc.pdf",
+        "context": ""
+      },
+      {
+        "id": "c31",
+        "title": "ba4dc24b-e84a-4228-bbf6-a1b52e638eca.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20261030/ba4dc24b-e84a-4228-bbf6-a1b52e638eca.pdf",
+        "context": ""
+      },
+      {
+        "id": "c32",
+        "title": "94715c26-25f8-47e6-869f-e0249c8a74e7.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260902/94715c26-25f8-47e6-869f-e0249c8a74e7.pdf",
+        "context": ""
+      },
+      {
+        "id": "c33",
+        "title": "0944afc4-9882-45a1-8fa6-1b1880862498.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260828/0944afc4-9882-45a1-8fa6-1b1880862498.pdf",
+        "context": ""
+      },
+      {
+        "id": "c34",
+        "title": "8194e657-1747-40d2-be87-f0898da6fa27.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260901/8194e657-1747-40d2-be87-f0898da6fa27.pdf",
+        "context": ""
+      },
+      {
+        "id": "c35",
+        "title": "19d0dfa2-e517-48db-ac75-fe89db17cbb7.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20260330/19d0dfa2-e517-48db-ac75-fe89db17cbb7.pdf",
+        "context": ""
+      },
+      {
+        "id": "c36",
+        "title": "87cd1445-1de4-4cd3-841b-1163bb1bb82f.pdf",
+        "type": "pdf",
+        "url": "https://s3gw.cmbimg.com/lb5001-cmbweb-prd-1255000097/cmbir/20261012/87cd1445-1de4-4cd3-841b-1163bb1bb82f.pdf",
+        "context": ""
+      },
+      {
+        "id": "c1",
+        "title": "App专享",
+        "type": "unknown",
+        "url": "https://market.cmbchina.com/MPage/online/220526171323778/download/index.html",
+        "context": "App专享"
+      },
+      {
+        "id": "c2",
+        "title": "掌上生活App 招商银行信用卡官方App",
+        "type": "unknown",
+        "url": "http://market.cmbchina.com/MPage/online/220526171323778/download/index.html",
+        "context": "招商银行App 支付 理财 借钱 一个App 掌上生活App 招商银行信用卡官方App 招贷App 让小微贷更简单"
+      }
+    ]
+  },
+  "response": {
+    "recommended": [
+      {
+        "id": "c4",
+        "reason": "2026年中期业绩数据摘要，中文完整版，最新可对比口径"
+      },
+      {
+        "id": "c13",
+        "reason": "2025年中期数据摘要，与最新中期同口径可同比"
+      },
+      {
+        "id": "c8",
+        "reason": "2025年度业绩数据摘要，年度口径作为对比基准"
+      }
+    ]
+  }
+}

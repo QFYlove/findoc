@@ -1,0 +1,68 @@
+{
+  "task": "rank",
+  "model": "deepseek-flash",
+  "request": {
+    "goal": "（用户未填写目标，请选择最值得对比的文档）",
+    "limit": 3,
+    "candidates": [
+      {
+        "id": "c4",
+        "title": "中国人寿慈善基金会2025年度工作报告",
+        "type": "pdf",
+        "url": "https://www.chinalife.com.cn/chinalife/attachDir/2026/08/2026082417153293703.pdf",
+        "context": "中国人寿慈善基金会2025年度工作报告"
+      },
+      {
+        "id": "c5",
+        "title": "中国人寿慈善基金会2024年度工作报告",
+        "type": "pdf",
+        "url": "https://www.chinalife.com.cn/chinalife/attachDir/2026/01/2026011614445039106.pdf",
+        "context": "中国人寿慈善基金会2024年度工作报告"
+      },
+      {
+        "id": "c6",
+        "title": "中国人寿慈善基金会2023年度工作报告",
+        "type": "pdf",
+        "url": "https://www.chinalife.com.cn/chinalife/fileDir/resource/cms/article/257198/282714/2024102816582949371.pdf",
+        "context": "中国人寿慈善基金会2023年度工作报告"
+      },
+      {
+        "id": "c1",
+        "title": "基金会管理条例",
+        "type": "pdf",
+        "url": "https://www.chinalife.com.cn/chinalife/fileDir/resource/cms/article/257192/257251/2021062220233041178.pdf",
+        "context": "基金会管理条例"
+      },
+      {
+        "id": "c2",
+        "title": "中华人民共和国慈善法",
+        "type": "pdf",
+        "url": "https://www.chinalife.com.cn/chinalife/fileDir/resource/cms/article/257192/257248/2021062220230589432.pdf",
+        "context": "中华人民共和国慈善法"
+      },
+      {
+        "id": "c3",
+        "title": "中国人寿慈善基金会章程",
+        "type": "pdf",
+        "url": "https://www.chinalife.com.cn/chinalife/fileDir/resource/cms/article/257192/257245/2021062220224540373.pdf",
+        "context": "中国人寿慈善基金会章程"
+      }
+    ]
+  },
+  "response": {
+    "recommended": [
+      {
+        "id": "c4",
+        "reason": "最新年度工作报告，与其余年度报告同类型可横向对比"
+      },
+      {
+        "id": "c5",
+        "reason": "上一完整年度报告，与2025年报告可直接对比"
+      },
+      {
+        "id": "c6",
+        "reason": "连续年度报告，形成三年趋势对比"
+      }
+    ]
+  }
+}

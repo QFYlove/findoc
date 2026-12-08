@@ -1,0 +1,192 @@
+{
+  "task": "analyze",
+  "model": "deepseek-flash",
+  "request": {
+    "goal": "对比中国银行 2025 年年报与季报中的营业收入、净利润等核心指标",
+    "doc_type": "上市银行定期报告",
+    "documents": [
+      {
+        "id": "d3",
+        "label": "中国银行 2025年一季报"
+      },
+      {
+        "id": "d2",
+        "label": "中国银行 2025年三季报"
+      },
+      {
+        "id": "d1",
+        "label": "中国银行 2025年年报"
+      }
+    ],
+    "fields": [
+      {
+        "key": "operating_revenue",
+        "name": "营业收入",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 1649.29,
+          "d2": 4912.04,
+          "d1": 6583.1
+        }
+      },
+      {
+        "key": "net_profit",
+        "name": "净利润",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 586.44,
+          "d2": 1895.89,
+          "d1": 2579.36
+        }
+      },
+      {
+        "key": "net_profit_attributable_to_parent",
+        "name": "归属于母公司所有者的净利润",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 543.64,
+          "d2": 1776.6,
+          "d1": 2430.21
+        }
+      },
+      {
+        "key": "net_interest_income",
+        "name": "利息净收入",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 1077.27,
+          "d2": 3257.92,
+          "d1": 4407.05
+        }
+      },
+      {
+        "key": "net_interest_margin",
+        "name": "净息差",
+        "type": "percent",
+        "unit": "%",
+        "values": {
+          "d3": 1.29,
+          "d2": 1.26,
+          "d1": 1.26
+        }
+      },
+      {
+        "key": "total_assets",
+        "name": "资产总计",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 359871.47,
+          "d2": 375501.63,
+          "d1": 383580.76
+        }
+      },
+      {
+        "key": "total_liabilities",
+        "name": "负债合计",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 330194.14,
+          "d2": 343128.49,
+          "d1": 351499.52
+        }
+      },
+      {
+        "key": "total_equity",
+        "name": "所有者权益合计",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 29677.33,
+          "d2": 32373.14,
+          "d1": null
+        }
+      },
+      {
+        "key": "loans_and_advances",
+        "name": "发放贷款和垫款总额",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 226087.48,
+          "d2": 233530.68,
+          "d1": 234534.92
+        }
+      },
+      {
+        "key": "deposits",
+        "name": "吸收存款总额",
+        "type": "money",
+        "unit": "亿元",
+        "values": {
+          "d3": 256104.99,
+          "d2": 256788.4,
+          "d1": 261824.31
+        }
+      },
+      {
+        "key": "weighted_average_roe",
+        "name": "加权平均净资产收益率",
+        "type": "percent",
+        "unit": "%",
+        "values": {
+          "d3": 9.09,
+          "d2": 8.98,
+          "d1": 8.94
+        }
+      }
+    ]
+  },
+  "response": {
+    "charts": [
+      {
+        "type": "line",
+        "title": "营业收入与净利润趋势",
+        "fields": [
+          "operating_revenue",
+          "net_profit"
+        ],
+        "doc_id": null
+      },
+      {
+        "type": "line",
+        "title": "资产与负债规模趋势",
+        "fields": [
+          "total_assets",
+          "total_liabilities"
+        ],
+        "doc_id": null
+      },
+      {
+        "type": "bar",
+        "title": "净息差与净资产收益率对比",
+        "fields": [
+          "net_interest_margin",
+          "weighted_average_roe"
+        ],
+        "doc_id": null
+      },
+      {
+        "type": "pie",
+        "title": "一季报资产负债构成",
+        "fields": [
+          "total_liabilities",
+          "total_equity"
+        ],
+        "doc_id": "d3"
+      }
+    ],
+    "highlights": [
+      "中国银行 2025 年年报营业收入 6,583.10 亿元，在三个报告期中最高",
+      "年报净利润 2,579.36 亿元，归属于母公司所有者的净利润 2,430.21 亿元",
+      "资产总计从一季报 359,871.47 亿元升至年报 383,580.76 亿元",
+      "净息差三季报与年报均为 1.26%，一季报为 1.29%",
+      "加权平均净资产收益率一季报 9.09% 最高，年报 8.94% 最低；年报所有者权益数据缺失"
+    ]
+  }
+}

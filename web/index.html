@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>findoc · 金融文档数据</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="rail">
+    <div class="brand">
+      <span class="brand-mark">findoc</span>
+      <span class="brand-sub">金融文档数据</span>
+    </div>
+    <ol class="steps" id="steps">
+      <li data-step="1"><span class="num">01</span><span class="label">找文档</span></li>
+      <li data-step="2"><span class="num">02</span><span class="label">定字段</span></li>
+      <li data-step="3"><span class="num">03</span><span class="label">复核</span></li>
+      <li data-step="4"><span class="num">04</span><span class="label">报告</span></li>
+    </ol>
+    <div class="rail-foot">
+      <div id="run-id" class="mono"></div>
+      <button class="link" id="restart" hidden>重新开始</button>
+    </div>
+  </aside>
+
+  <main id="main">
+    <div id="banner" class="banner" hidden></div>
+    <section id="view"></section>
+  </main>
+
+  <template id="tpl-busy">
+    <div class="busy">
+      <div class="busy-line"><span></span></div>
+      <p class="busy-text"></p>
+    </div>
+  </template>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

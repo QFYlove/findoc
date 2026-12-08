@@ -1,0 +1,92 @@
+{
+  "task": "rank",
+  "model": "deepseek-flash",
+  "request": {
+    "goal": "对比 2025 年年度报告中的营业收入和净利润",
+    "limit": 3,
+    "candidates": [
+      {
+        "id": "c1",
+        "title": "2025年半年度报告（A股）",
+        "type": "pdf",
+        "url": "https://www.boc.cn/investor/ir3/202508/P020250829610484273117.pdf",
+        "context": "2025年半年度报告（A股） [ 2025-08-29 ]"
+      },
+      {
+        "id": "c2",
+        "title": "2026年半年度报告（A股）",
+        "type": "pdf",
+        "url": "https://pic.bankofchina.com/bocappd/report/202608/P020260828605977184329.pdf",
+        "context": "2026年半年度报告（A股） [ 2026-08-28 ]"
+      },
+      {
+        "id": "c3",
+        "title": "中国银行股份有限公司2025年年度报告",
+        "type": "pdf",
+        "url": "https://pic.bankofchina.com/bocappd/report/202603/P020260330667255171149.pdf",
+        "context": "2025年年度报告（A股） [ 2026-03-30 ]"
+      },
+      {
+        "id": "c4",
+        "title": "2025年年度报告（H股）",
+        "type": "pdf",
+        "url": "https://pic.bankofchina.com/bocappd/report/202603/P020260330594077981713.pdf",
+        "context": "2025年年度报告（H股） [ 2026-03-30 ]"
+      },
+      {
+        "id": "c5",
+        "title": "2025年半年度报告（A股印刷版）",
+        "type": "pdf",
+        "url": "https://www.boc.cn/investor/ir3/202509/P020250929596445323748.pdf",
+        "context": "2025年半年度报告（A股印刷版） [ 2025-09-29 ]"
+      },
+      {
+        "id": "c6",
+        "title": "2026年半年度报告（A股印刷版）",
+        "type": "pdf",
+        "url": "https://pic.bankofchina.com/bocappd/report/202609/P020260928583835200581.pdf",
+        "context": "2026年半年度报告（A股印刷版） [ 2026-09-28 ]"
+      },
+      {
+        "id": "c7",
+        "title": "2025年第三季度报告（A股）",
+        "type": "pdf",
+        "url": "https://www.boc.cn/investor/ir3/202510/P020251028595233172291.pdf",
+        "context": "2025年第三季度报告（A股） [ 2025-10-28 ]"
+      },
+      {
+        "id": "c8",
+        "title": "2025年第三季度报告（H股）",
+        "type": "pdf",
+        "url": "https://www.boc.cn/investor/ir3/202510/P020251028595438014639.pdf",
+        "context": "2025年第三季度报告（H股） [ 2025-10-28 ]"
+      },
+      {
+        "id": "c9",
+        "title": "2025年第一季度报告（A股）",
+        "type": "pdf",
+        "url": "https://www.boc.cn/investor/ir3/202504/P020250429641814992886.pdf",
+        "context": "2025年第一季度报告（A股） [ 2025-04-29 ]"
+      },
+      {
+        "id": "c10",
+        "title": "2025年第一季度报告（H股）",
+        "type": "pdf",
+        "url": "https://www.boc.cn/investor/ir3/202504/P020250429641955203263.pdf",
+        "context": "2025年第一季度报告（H股） [ 2025-04-29 ]"
+      }
+    ]
+  },
+  "response": {
+    "recommended": [
+      {
+        "id": "c3",
+        "reason": "2025年年度报告A股正文，含全年营业收入与净利润"
+      },
+      {
+        "id": "c4",
+        "reason": "2025年年度报告H股，与A股年报同期，可交叉核对"
+      }
+    ]
+  }
+}

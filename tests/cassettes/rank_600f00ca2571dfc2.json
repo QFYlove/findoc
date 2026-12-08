@@ -1,0 +1,166 @@
+{
+  "task": "rank",
+  "model": "deepseek-flash",
+  "request": {
+    "goal": "（用户未填写目标，请选择最值得对比的文档）",
+    "limit": 3,
+    "candidates": [
+      {
+        "id": "c1",
+        "title": "易方达奥明日经225交易型开放式指数证券投资基金（QDII）午间收盘溢价风险提示公告 2026-11-17 819239",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%A5%A5%E6%98%8E%E6%97%A5%E7%BB%8F225%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E5%8D%88%E9%97%B4%E6%94%B6%E7%9B%98%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c2",
+        "title": "易方达MSCI美国50交易型开放式指数证券投资基金（QDII）午间收盘溢价风险提示公告 2026-11-17 819238",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BEMSCI%E7%BE%8E%E5%9B%BD50%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E5%8D%88%E9%97%B4%E6%94%B6%E7%9B%98%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c3",
+        "title": "易方达纳斯达克100交易型开放式指数证券投资基金（QDII）二级市场交易价格溢价风险提示及停复牌公告 2026-11-17 819237",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B100%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E4%BA%8C%E7%BA%A7%E5%B8%82%E5%9C%BA%E4%BA%A4%E6%98%93%E4%BB%B7%E6%A0%BC%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%8F%8A%E5%81%9C%E5%A4%8D%E7%89%8C%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c4",
+        "title": "易方达MSCI美国50交易型开放式指数证券投资基金（QDII）溢价风险提示公告 2026-11-17 819236",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BEMSCI%E7%BE%8E%E5%9B%BD50%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c5",
+        "title": "易方达中证A500红利低波动交易型开放式指数证券投资基金联接基金提前结束募集的公告 2026-11-17 819235",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E4%B8%AD%E8%AF%81A500%E7%BA%A2%E5%88%A9%E4%BD%8E%E6%B3%A2%E5%8A%A8%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%E6%8F%90%E5%89%8D%E7%BB%93%E6%9D%9F%E5%8B%9F%E9%9B%86%E7%9A%84%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c6",
+        "title": "易方达基金管理有限公司关于调低易方达高等级信用债债券型证券投资基金费率并修订基金合同、托管协议的公告 2026-11-17 819234",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9F%BA%E9%87%91%E7%AE%A1%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E8%B0%83%E4%BD%8E%E6%98%93%E6%96%B9%E8%BE%BE%E9%AB%98%E7%AD%89%E7%BA%A7%E4%BF%A1%E7%94%A8%E5%80%BA%E5%80%BA%E5%88%B8%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E8%B4%B9%E7%8E%87%E5%B9%B6%E4%BF%AE%E8%AE%A2%E5%9F%BA%E9%87%91%E5%90%88%E5%90%8C%E3%80%81%E6%89%98%E7%AE%A1%E5%8D%8F%E8%AE%AE%E7%9A%84%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c7",
+        "title": "易方达高等级信用债债券型证券投资基金托管协议 2026-11-17 819233",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E9%AB%98%E7%AD%89%E7%BA%A7%E4%BF%A1%E7%94%A8%E5%80%BA%E5%80%BA%E5%88%B8%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E6%89%98%E7%AE%A1%E5%8D%8F%E8%AE%AE.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c8",
+        "title": "易方达高等级信用债债券型证券投资基金基金合同 2026-11-17 819232",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E9%AB%98%E7%AD%89%E7%BA%A7%E4%BF%A1%E7%94%A8%E5%80%BA%E5%80%BA%E5%88%B8%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%9F%BA%E9%87%91%E5%90%88%E5%90%8C.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c11",
+        "title": "易方达国证石油天然气交易型开放式指数证券投资基金发起式联接基金招募说明书 2026-11-17 819229",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c12",
+        "title": "易方达国证石油天然气交易型开放式指数证券投资基金发起式联接基金托管协议 2026-11-17 819228",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%E6%89%98%E7%AE%A1%E5%8D%8F%E8%AE%AE.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c13",
+        "title": "易方达国证石油天然气交易型开放式指数证券投资基金发起式联接基金基金合同 2026-11-17 819227",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%E5%9F%BA%E9%87%91%E5%90%88%E5%90%8C.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c14",
+        "title": "易方达国证石油天然气交易型开放式指数证券投资基金发起式联接基金基金份额发售公告 2026-11-17 819226",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%E5%9F%BA%E9%87%91%E4%BB%BD%E9%A2%9D%E5%8F%91%E5%94%AE%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c15",
+        "title": "易方达国证石油天然气交易型开放式指数证券投资基金发起式联接基金（易方达国证石油天然气ETF联接发起式C）基金产品资料概要 2026-11-17 819225",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%EF%BC%88%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94ETF%E8%81%94%E6%8E%A5%E5%8F%91%E8%B5%B7%E5%BC%8FC%EF%BC%89%E5%9F%BA%E9%87%91%E4%BA%A7%E5%93%81%E8%B5%84%E6%96%99%E6%A6%82%E8%A6%81.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c16",
+        "title": "易方达国证石油天然气交易型开放式指数证券投资基金发起式联接基金（易方达国证石油天然气ETF联接发起式A）基金产品资料概要 2026-11-17 819224",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91%EF%BC%88%E6%98%93%E6%96%B9%E8%BE%BE%E5%9B%BD%E8%AF%81%E7%9F%B3%E6%B2%B9%E5%A4%A9%E7%84%B6%E6%B0%94ETF%E8%81%94%E6%8E%A5%E5%8F%91%E8%B5%B7%E5%BC%8FA%EF%BC%89%E5%9F%BA%E9%87%91%E4%BA%A7%E5%93%81%E8%B5%84%E6%96%99%E6%A6%82%E8%A6%81.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c17",
+        "title": "易方达奥明日经225交易型开放式指数证券投资基金（QDII）午间收盘溢价风险提示公告 2026-11-16 819180",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261116/%E6%98%93%E6%96%B9%E8%BE%BE%E5%A5%A5%E6%98%8E%E6%97%A5%E7%BB%8F225%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E5%8D%88%E9%97%B4%E6%94%B6%E7%9B%98%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c18",
+        "title": "易方达MSCI美国50交易型开放式指数证券投资基金（QDII）午间收盘溢价风险提示公告 2026-11-16 819179",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261116/%E6%98%93%E6%96%B9%E8%BE%BEMSCI%E7%BE%8E%E5%9B%BD50%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E5%8D%88%E9%97%B4%E6%94%B6%E7%9B%98%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c19",
+        "title": "易方达MSCI美国50交易型开放式指数证券投资基金（QDII）溢价风险提示及停牌公告 2026-11-16 819138",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261116/%E6%98%93%E6%96%B9%E8%BE%BEMSCI%E7%BE%8E%E5%9B%BD50%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%8F%8A%E5%81%9C%E7%89%8C%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c20",
+        "title": "易方达标普信息科技指数证券投资基金（LOF）二级市场交易价格溢价风险提示公告 2026-11-16 819137",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261116/%E6%98%93%E6%96%B9%E8%BE%BE%E6%A0%87%E6%99%AE%E4%BF%A1%E6%81%AF%E7%A7%91%E6%8A%80%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88LOF%EF%BC%89%E4%BA%8C%E7%BA%A7%E5%B8%82%E5%9C%BA%E4%BA%A4%E6%98%93%E4%BB%B7%E6%A0%BC%E6%BA%A2%E4%BB%B7%E9%A3%8E%E9%99%A9%E6%8F%90%E7%A4%BA%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c9",
+        "title": "关于易方达伊塔乌巴西IBOVESPA交易型开放式指数证券投资基金（QDII）2026年11月20日暂停申购、赎回业务的提示性公告 2026-11-17 819231",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E5%85%B3%E4%BA%8E%E6%98%93%E6%96%B9%E8%BE%BE%E4%BC%8A%E5%A1%94%E4%B9%8C%E5%B7%B4%E8%A5%BFIBOVESPA%E4%BA%A4%E6%98%93%E5%9E%8B%E5%BC%80%E6%94%BE%E5%BC%8F%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%892026%E5%B9%B411%E6%9C%8820%E6%97%A5%E6%9A%82%E5%81%9C%E7%94%B3%E8%B4%AD%E3%80%81%E8%B5%8E%E5%9B%9E%E4%B8%9A%E5%8A%A1%E7%9A%84%E6%8F%90%E7%A4%BA%E6%80%A7%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      },
+      {
+        "id": "c10",
+        "title": "关于易方达悦稳一年持有期混合型证券投资基金可能触发基金合同终止情形的提示性公告 2026-11-17 819230",
+        "type": "pdf",
+        "url": "https://cdn.efunds.com.cn/owch/data/bulletin/20261117/%E5%85%B3%E4%BA%8E%E6%98%93%E6%96%B9%E8%BE%BE%E6%82%A6%E7%A8%B3%E4%B8%80%E5%B9%B4%E6%8C%81%E6%9C%89%E6%9C%9F%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%8F%AF%E8%83%BD%E8%A7%A6%E5%8F%91%E5%9F%BA%E9%87%91%E5%90%88%E5%90%8C%E7%BB%88%E6%AD%A2%E6%83%85%E5%BD%A2%E7%9A%84%E6%8F%90%E7%A4%BA%E6%80%A7%E5%85%AC%E5%91%8A.pdf",
+        "context": "法律文件 定期报告 临时公告 澄清公告与说明"
+      }
+    ]
+  },
+  "response": {
+    "recommended": [
+      {
+        "id": "c11",
+        "reason": "同一新基金招募说明书，内容最完整的核心法律文件"
+      },
+      {
+        "id": "c13",
+        "reason": "同一新基金基金合同，与招募说明书同日可相互对照"
+      },
+      {
+        "id": "c12",
+        "reason": "同一新基金托管协议，完善合同与运作条款对比"
+      }
+    ]
+  }
+}
